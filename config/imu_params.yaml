@@ -1,0 +1,10 @@
+#Accelerometer
+accelerometer_noise_density: 0.0028
+accelerometer_random_walk: 0.00086
+
+#Gyroscope
+gyroscope_noise_density: 0.00016
+gyroscope_random_walk: 2.2e-05
+
+rostopic: /mavros/imu/data
+update_rate: 50.0
